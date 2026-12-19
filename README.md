@@ -1,0 +1,2 @@
+# ChillMate
+Our Serverpod Project
