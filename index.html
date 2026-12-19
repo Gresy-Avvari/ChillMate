@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ChillMate - Smart Commuting</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <aside class="sidebar">
+    <h2>🚀 ChillMate</h2>
+
+    <nav>
+      <button onclick="showPage('dashboard')">🏠 Dashboard</button>
+      <button onclick="showPage('challenges')">🎯 Challenges</button>
+      <button onclick="showPage('rewards')">🏆 Rewards</button>
+      <button onclick="showPage('leaderboard')">🥇 Leaderboard</button>
+      <button onclick="showPage('profile')">👤 Profile</button>
+    </nav>
+
+    <p class="tagline">Commute. Earn. Grow.</p>
+  </aside>
+
+  <main>
+    <header>
+      <div>
+        <h1 id="pageTitle">Dashboard</h1>
+        <p>Welcome back! Ready for your next commute?</p>
+      </div>
+    <button class="profile" 
+    onclick="showPage('profile')">
+  👤 Student
+</button>
+    </header>
+
+    <section id="dashboard" class="page">
+      <h2>Your progress</h2>
+
+      <div class="cards">
+        <div class="card">
+          <h3>⭐ Points</h3>
+          <p id="points">0</p>
+        </div>
+
+        <div class="card">
+          <h3>🔥 Streak</h3>
+          <p id="streak">0 days</p>
+        </div>
+
+        <div class="card">
+          <h3>🚗 Rides</h3>
+          <p id="rides">0</p>
+        </div>
+      </div>
+
+      <button class="primary" 
+      onclick="openRideModal()">
+  + Complete Demo Ride
+</button>
+
+<div id="rideModal" class="modal hidden">
+  <div class="modal-content">
+    <h2>🚗 Complete your ride?</h2>
+    <p>Confirm that you completed a shared commute.</p>
+
+    <button class="primary" 
+    onclick="confirmRide()">
+      Confirm Ride
+    </button>
+
+    <button class="cancel" 
+    onclick="closeRideModal()">
+      Cancel
+    </button>
+  </div>
+</div>
+
+      <h2>Recommended for you</h2>
+      <div id="recommendations"></div>
+    </section>
+
+    <section id="challenges" class="page hidden">
+      <h2>Weekly Challenges</h2>
+      <div id="challengeList"></div>
+    </section>
+
+    <section id="rewards" class="page hidden">
+      <h2>Your Achievement Badges</h2>
+      <div id="badgeList"></div>
+    </section>
+
+    <section id="leaderboard" class="page hidden">
+      <h2>Top Commuters</h2>
+      <div id="leaderboardList"></div>
+    </section>
+
+    <section id="profile" class="page hidden">
+  <h2>My Profile</h2>
+
+  <div class="item profile-card">
+    <div class="profile-avatar">👤</div>
+
+    <h2>Student</h2>
+    <p>ChillMate Community Member</p>
+
+    <div class="profile-stats">
+      <div>
+        <h3 id="profilePoints">0</h3>
+        <p>Total Points</p>
+      </div>
+
+      <div>
+        <h3 id="profileRides">0</h3>
+        <p>Completed Rides</p>
+      </div>
+
+      <div>
+        <h3 id="profileStreak">0</h3>
+        <p>Day Streak</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
